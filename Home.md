@@ -3,20 +3,20 @@ J'utilise la bibliothèque Javascript "Leaflet"
 Actuellement j'utilise un xml de ma fabrication pour stocker les informations liées aux villes.
 Le format est :
 
-`    <lieu>`
-        `<nom>Markony</nom>`
-        `<affiliation>Thunk</affiliation>`
-        `<habitants>4000</habitants>`
-        `<divers>Comptoir commercial</divers>`
-        `<chagars>`
-            `<chagar num="71" visibilite="mj">Visite à Markony 1/2</chagar>`
-            `<chagar num="72" visibilite="mj">Visite à Markony 2/2</chagar>`
-        `</chagars>`
-        `<coordonnees>`
-            `<lat>124</lat>`
-            `<lng>61</lng>`
-        `</coordonnees>`
-    `</lieu>`
+`    <lieu>
+        <nom>Markony</nom>
+        <affiliation>Thunk</affiliation>
+        <habitants>4000</habitants>
+        <divers>Comptoir commercial</divers>
+        <chagars>
+            <chagar num="71" visibilite="mj">Visite à Markony 1/2</chagar>
+            <chagar num="72" visibilite="mj">Visite à Markony 2/2</chagar>
+        </chagars>
+        <coordonnees>
+            <lat>124</lat>
+            <lng>61</lng>
+        </coordonnees>
+    </lieu>`
 
 Vous pouvez chopper le fichier xml à l'url suivante : http://cyol.fr/blmMap/data/ville.xml
 Si vous vous sentez le courage de l'étoffer, renvoyer moi la nouvelle version et je la mettrais en ligne.
